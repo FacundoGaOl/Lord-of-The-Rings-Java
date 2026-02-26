@@ -66,5 +66,5 @@ public abstract class Character {
         this.faction = faction;
     }
 
-    public abstract String introduction()
+    public abstract String introduction();
 }
