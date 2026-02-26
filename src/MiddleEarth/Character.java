@@ -1,4 +1,4 @@
-package Cast;
+package MiddleEarth;
 
 public abstract class Character {
     private String name;

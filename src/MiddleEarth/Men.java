@@ -1,10 +1,10 @@
-package Cast;
+package MiddleEarth;
 
-public class People extends Character {
+public class Men extends Character {
     private String kingdom;
     private String lineage;
 
-    public People(String name, String title, String birthDate, String weapon, String species, String faction, String kingdom, String lineage) {
+    public Men(String name, String title, String birthDate, String weapon, String species, String faction, String kingdom, String lineage) {
         super(name, title, birthDate, weapon, species, faction);
         this.kingdom = kingdom;
         this.lineage = lineage;
