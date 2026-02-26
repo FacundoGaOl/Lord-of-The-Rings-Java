@@ -2,23 +2,23 @@ package MiddleEarth;
 
 public class Elf extends Character{
 
-    private String linage;
+    private String lineage;
     private boolean foresight;
     private String kingdom;
 
     public Elf(String name, String title, String birthDate, String weapon, String species, String faction, String linage, String kingdom, boolean foresight) {
         super(name, title, birthDate, weapon, species, faction);
-        this.linage = linage;
+        this.lineage = linage;
         this.kingdom = kingdom;
         this.foresight = foresight;
     }
 
-    public String getLinage() {
-        return linage;
+    public String getLineage() {
+        return lineage;
     }
 
-    public void setLinage(String linage) {
-        this.linage = linage;
+    public void setLineage(String linage) {
+        this.lineage = linage;
     }
 
     public boolean isForesight() {
@@ -39,6 +39,9 @@ public class Elf extends Character{
 
     @Override
     public String introduction() {
-        return "I'm "+getName();
+        String watch = null;
+        if(foresight) { watch = " I can see the future";}
+        String firstPart = super.introduction();
+        return firstPart+" of the "+getLineage()+" from "+getKingdom()+ watch;
     }
 }

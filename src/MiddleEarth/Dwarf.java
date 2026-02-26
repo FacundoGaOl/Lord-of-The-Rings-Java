@@ -1,6 +1,6 @@
 package MiddleEarth;
 
-public class Dwarf extends Character{
+public class Dwarf extends Character {
 
     private String house;
 
@@ -19,6 +19,7 @@ public class Dwarf extends Character{
 
     @Override
     public String introduction() {
-        return "I'm "+getName();
+        String firstPart = super.introduction();
+        return firstPart + "of the House of " + getHouse();
     }
 }

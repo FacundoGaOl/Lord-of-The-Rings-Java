@@ -66,5 +66,7 @@ public abstract class Character {
         this.faction = faction;
     }
 
-    public abstract String introduction();
+    public String introduction(){
+        return "I'm "+getName()+", the " +getTitle()+ " My "+ getWeapon()+ " defends the " + getFaction()+". I'm a "+getSpecies();
+    };
 }

@@ -19,6 +19,7 @@ public class Creature extends Character{
 
     @Override
     public String introduction() {
-        return "I'm "+getName();
+        String firstPart = super.introduction();
+        return firstPart + " from " + getHabitat();
     }
 }

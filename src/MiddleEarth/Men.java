@@ -28,7 +28,8 @@ public class Men extends Character {
 
     @Override
     public String introduction() {
-        return "I'm "+getName();
+        String firstPart = super.introduction();
+        return firstPart+"of the "+getLineage()+" and from "+getKingdom();
     }
 }
 

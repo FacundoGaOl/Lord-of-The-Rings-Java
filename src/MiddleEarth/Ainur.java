@@ -29,6 +29,9 @@ public class Ainur extends Character {
 
     @Override
     public String introduction() {
-        return "I'm "+getName();
+        String corruption = null;
+        if (isCorrupted) {corruption = " that have fallen to the shadows";}
+        String firstPart = super.introduction();
+        return firstPart + ". An " + getCategory() + corruption;
     }
 }
